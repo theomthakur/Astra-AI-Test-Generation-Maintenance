@@ -1,0 +1,30 @@
+{
+  "recording_id": "checkout_flow",
+  "start_url": "https://example.com",
+  "browser_name": "chromium",
+  "viewport_width": 1280,
+  "viewport_height": 720,
+  "actions": [
+    {
+      "action_type": "navigate",
+      "page_url": "https://example.com",
+      "timestamp": 1700000000
+    },
+    {
+      "action_type": "click",
+      "selector": {"xpath": "//button[1]", "text": "Shop"},
+      "timestamp": 1700000001
+    },
+    {
+      "action_type": "input",
+      "selector": {"xpath": "//input[@name='email']", "placeholder": "Email"},
+      "value": "user@example.com",
+      "timestamp": 1700000002
+    },
+    {
+      "action_type": "click",
+      "selector": {"xpath": "//button[@type='submit']", "text": "Checkout"},
+      "timestamp": 1700000003
+    }
+  ]
+}

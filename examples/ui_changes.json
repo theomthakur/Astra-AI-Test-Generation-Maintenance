@@ -1,0 +1,12 @@
+{
+  "baseline": "screenshots/login_baseline.png",
+  "current": "screenshots/login_current.png",
+  "changes": [
+    {
+      "change_type": "modified",
+      "bounding_box": [100, 200, 80, 30],
+      "description": "Login button moved",
+      "confidence": 0.78
+    }
+  ]
+}
